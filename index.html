@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1><i class="fas fa-exchange-alt icon"></i>Currency Converter</h1>
+        
+        <div class="input-group">
+            <label for="amount"><i class="fas fa-dollar-sign icon"></i>Amount</label>
+            <input type="number" id="amount" placeholder="Enter amount" min="0" step="0.01" value="1">
+        </div>
+
+        <div class="currency-row">
+            <div class="currency-group">
+                <label for="fromCurrency"><i class="fas fa-arrow-up icon"></i>From</label>
+                <select id="fromCurrency">
+                    <option value="USD">USD - US Dollar</option>
+                    <option value="EUR">EUR - Euro</option>
+                    <option value="GBP">GBP - British Pound</option>
+                    <option value="JPY">JPY - Japanese Yen</option>
+                    <option value="AUD">AUD - Australian Dollar</option>
+                    <option value="CAD">CAD - Canadian Dollar</option>
+                    <option value="CHF">CHF - Swiss Franc</option>
+                    <option value="CNY">CNY - Chinese Yuan</option>
+                    <option value="INR">INR - Indian Rupee</option>
+                    <option value="VND">VND - Vietnamese Dong</option>
+                </select>
+            </div>
+
+            <div class="currency-group">
+                <label for="toCurrency"><i class="fas fa-arrow-down icon"></i>To</label>
+                <select id="toCurrency">
+                    <option value="USD">USD - US Dollar</option>
+                    <option value="EUR">EUR - Euro</option>
+                    <option value="GBP">GBP - British Pound</option>
+                    <option value="JPY">JPY - Japanese Yen</option>
+                    <option value="AUD">AUD - Australian Dollar</option>
+                    <option value="CAD">CAD - Canadian Dollar</option>
+                    <option value="CHF">CHF - Swiss Franc</option>
+                    <option value="CNY">CNY - Chinese Yuan</option>
+                    <option value="INR">INR - Indian Rupee</option>
+                    <option value="VND" selected>VND - Vietnamese Dong</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="button-group">
+            <button class="btn-convert" onclick="convertCurrency()">
+                <i class="fas fa-sync-alt icon"></i>Convert
+            </button>
+            <button class="btn-reset" onclick="resetForm()">
+                <i class="fas fa-redo icon"></i>Reset
+            </button>
+        </div>
+
+        <div class="result-area" id="resultArea">
+            <div class="result-text">Converted Amount</div>
+            <div class="result-value" id="resultValue">-</div>
+        </div>
+
+        <div class="credit">
+            <p>By <a targer="_blank" href="https://github.com/Kiriam1601">Hai Nam</a> the repo on <a targer="_blank" href="https://www.linkedin.com/in/dhainam/">Github</a></p>
+        </div>
+    </div>
+
+    <div id="toast-notification">Already copied data <i class="fas fa-check-circle"></i></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
